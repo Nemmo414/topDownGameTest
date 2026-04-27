@@ -1,0 +1,8 @@
+Red tipova komponenata:
+
+-sprite
+-transform
+-movement
+-interaction
+-interacter
+-hitbox

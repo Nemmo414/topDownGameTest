@@ -1,0 +1,5 @@
+TODO:
+
+>Pregledati zasto lazni 3D efekat (sortiranje spriteova po Y koordinati) ne radi kad se scale promeni. Popraviti. [Gotovo]
+>Dodati serijalizaciju ECS entityja. [Gotovo?... Dobro ide.]
+>Implementirati ECS u Room editor. []

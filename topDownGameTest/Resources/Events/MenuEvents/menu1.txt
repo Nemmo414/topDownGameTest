@@ -1,0 +1,4 @@
+//"brrr" (n)
+[MOVEPLAYER(20, 60)] (n)
+[CLOSEMENU] (n)
+[ENDDIALOGUE] (0)

@@ -1,0 +1,41 @@
+27. Dec. 2024.
+20:21
+
+>Nova godina se priblizava. Dodao sam ove tekstualne datoteke u projekat. Dnevnik ce mi sluziti
+ da zapisujem napredak. Za sad sve ide ok, mada ima par malih problema. Valjda cu i njih resiti nekad ubrzo.
+ Uspeo sam da dodam sortiranje spriteova po Y koordinati, mada kad im promenim scale tj. razmeru kao da ne radi.
+ Sad moram da idem da popunim listu obaveza haha. 
+
+ 15. Mart 2025.
+ 21:38
+
+ >Gorespomenuta nova godina je prosla, i to neobicno. Naime, ruzno sam se protegao i ukocio mi se vrat, i nisam
+  mogao da ga savijem kako treba. Vece nove godine sam proveo kod kuce. E sad, zasto ovo pricam u Martu? Prvo:
+  zaboravio sam da imam ovaj dnevnik u projektu, i drugo: vec odavno nisam radio na engineu. Od prosle unesene 
+  beleske dodao sam ECS (neke osnove). Veceras pisem serijalizaciju ECS-a, a nekad kasnije cu valjda promeniti room
+  editor da radi entity creation. Zasto sam uopste dodavao ovakav sistem? Prvo: prosli je bio uzasan, i drugo: ovo
+  bi trebalo mnogo da olaksa rad sa zavrsenim (ako ce se ovaj projekat ikad moci tako nazvati) proizvodom. Sve ovo 
+  sad pisem jer odlazem pravi rad na engineu. Sta jos mogu da dodam? A da, juce (14. Mart) sam dobio email od nekog
+  Strahinjinog poznanika kojem je Strahinja ispricao o engineu, i covek je pomislio da sam ja sigurno neki vrhunski
+  programer i da je ovo neki neverovatan projekat i trazio od mene pomoc / saradnju pri upisivanju fakulteta. Krajnje
+  apsurdno. Jos jedna beleska, danas sam poceo da brisem neki stari zakomentarisani kod koji dugo nisam dirao, ni 
+  sam ne znam zasto. Valjda sam hteo da ga ocuvam za slucaj da zatreba, iz nepoverenja u svoju sposobnost da napisem
+  funkcionalan kod. Pa, veceras sam poceo sa brisanjem i planiram da nastavim, mada cu neke artefakte postedeti, za
+  uspomenu. Buduci citaoce, pozeli proslom meni srecu. Vreme je da pocnem sa do sada potencijalno najtezim delom
+  rada, mada cu to verovatno uraditi tek sutra. Moram da radim vezbe. Do sledeceg pisanja!
+
+12. Maj 2025.
+19:42
+
+>Najzad se nakanih malo da radim. Naporno je ali mislim da napredujem. Implementiram AssetManager klasu - i, 
+ naravno, moram na Balkanu (u setnju). Saznah to u toku pisanja prosle recenice. U svakom slucaju, nisam zadovoljan
+ time koliko sporo napredujem, ali napredak postoji, rekao bih. Inace, danas sam malo igrao Hypixel. Veoma sam los.
+ Igrao sam par verzija duels minigamea, i izgubio bar stotinak puta a pobedio mozda desetak. Takav je zivot. Do 
+ sledeceg pisanja!
+
+ 24. Jun 2025.
+ 14:39
+ >Evo opet malo rada, mada ga je bilo i od proslog teksta u dnevniku, samo nisam nista zapisivao. Danas malo cistim 
+  kod od zastarelih klasa i funkcija, nepromisljeno izvedenih #include-ova koji jednostavno ne odgovaraju uslovima
+  modernih vremena i takvih budalastina. Ako sve to prodje kako treba dodacu room saving i room loading sa novim ECS
+  sistemom. Sve u svemu, sve je u redu (i u svemu, cini se). Do sledeceg pisanja!
